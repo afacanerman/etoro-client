@@ -1,6 +1,6 @@
-using eToro.Client.Models.Watchlists;
+using EToro.Client.Models.Watchlists;
 
-namespace eToro.Client.Services;
+namespace EToro.Client.Services;
 
 /// <summary>
 /// Create, read, update, and delete watchlists and their items.

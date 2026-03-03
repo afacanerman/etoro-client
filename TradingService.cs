@@ -1,6 +1,6 @@
-using eToro.Client.Models.Trading;
+using EToro.Client.Models.Trading;
 
-namespace eToro.Client.Services;
+namespace EToro.Client.Services;
 
 /// <summary>
 /// Execute and manage market orders, limit orders, and view portfolio/PnL.

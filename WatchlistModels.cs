@@ -1,4 +1,4 @@
-namespace eToro.Client.Models.Watchlists;
+namespace EToro.Client.Models.Watchlists;
 
 public record Watchlist
 {

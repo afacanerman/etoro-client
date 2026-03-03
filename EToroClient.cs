@@ -1,10 +1,10 @@
-using eToro.Client.Services;
+using EToro.Client.Services;
 using Microsoft.Extensions.DependencyInjection;
 
-namespace eToro.Client;
+namespace EToro.Client;
 
 /// <summary>
-/// The main entry point for the eToro API client.
+/// The main entry point for the EToro API client.
 /// Provides access to all service areas: market data, trading, watchlists, feeds, and user info.
 /// </summary>
 public class EToroClient

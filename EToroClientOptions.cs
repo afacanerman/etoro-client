@@ -1,4 +1,4 @@
-namespace eToro.Client;
+namespace EToro.Client;
 
 /// <summary>
 /// Configuration options for the eToro API client.

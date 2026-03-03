@@ -1,4 +1,4 @@
-namespace eToro.Client.Exceptions;
+namespace EToro.Client;
 
 /// <summary>
 /// Thrown when the eToro API returns a non-success HTTP status code.

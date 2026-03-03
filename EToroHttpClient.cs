@@ -1,13 +1,12 @@
 using System.Text.Json;
 using System.Text.Json.Serialization;
-using eToro.Client.Exceptions;
 
-namespace eToro.Client;
+namespace EToro.Client;
 
 /// <summary>
-/// Base HTTP client that injects eToro authentication headers on every request.
+/// Base HTTP client that injects EToro authentication headers on every request.
 /// </summary>
-internal class EToroHttpClient
+public sealed class EToroHttpClient
 {
     private readonly HttpClient _http;
 

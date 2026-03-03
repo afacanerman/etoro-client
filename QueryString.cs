@@ -1,4 +1,4 @@
-namespace eToro.Client;
+namespace EToro.Client;
 
 /// <summary>
 /// Utility for building URL query strings from key/value pairs.

@@ -1,7 +1,7 @@
-using eToro.Client.Models.Feeds;
-using eToro.Client.Models.UserInfo;
+using EToro.Client.Models.Feeds;
+using EToro.Client.Models.UserInfo;
 
-namespace eToro.Client.Services;
+namespace EToro.Client.Services;
 
 /// <summary>Read and post to eToro social feeds.</summary>
 public class FeedsService(EToroHttpClient http)

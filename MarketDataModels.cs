@@ -1,4 +1,4 @@
-namespace eToro.Client.Models.MarketData;
+namespace EToro.Client.Models.MarketData;
 
 public record InstrumentSearchResult
 {

@@ -1,6 +1,6 @@
-using eToro.Client.Models.MarketData;
+using EToro.Client.Models.MarketData;
 
-namespace eToro.Client.Services;
+namespace EToro.Client.Services;
 
 /// <summary>
 /// Access real-time and historical market data including instruments, prices, and candles.

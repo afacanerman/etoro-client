@@ -1,6 +1,4 @@
-using System.Text.Json.Serialization;
-
-namespace eToro.Client.Models.Trading;
+namespace EToro.Client.Models.Trading;
 
 // ── Open market order by amount ──────────────────────────────────────────────
 
